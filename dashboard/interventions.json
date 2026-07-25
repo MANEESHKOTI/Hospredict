@@ -1,0 +1,40 @@
+{
+    "interventions": [
+        {
+            "condition": {
+                "risk_threshold": 0.60,
+                "top_feature": "polypharmacy_flag"
+            },
+            "recommendation": "Schedule immediate Pharmacist Medication Reconciliation within 24 hours of discharge."
+        },
+        {
+            "condition": {
+                "risk_threshold": 0.50,
+                "top_feature": "prior_admissions_180d"
+            },
+            "recommendation": "Assign Social Worker to assess barriers to primary care access."
+        },
+        {
+            "condition": {
+                "risk_threshold": 0.60,
+                "top_feature": "charlson_comorbidity_index"
+            },
+            "recommendation": "Initiate chronic disease management follow-up call within 48 hours."
+        },
+        {
+            "condition": {
+                "risk_threshold": 0.70,
+                "top_feature": "age"
+            },
+            "recommendation": "Evaluate for home health assistance and fall risk assessment."
+        }
+    ],
+    "default_high_risk": [
+        "Schedule primary care follow-up within 7 days.",
+        "Ensure patient has clear discharge instructions and prescriptions."
+    ],
+    "default_low_risk": [
+        "Standard discharge protocol.",
+        "Provide contact information for primary care physician."
+    ]
+}
